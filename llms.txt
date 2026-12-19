@@ -1,0 +1,27 @@
+# Prafull Saxena
+
+> Data Visualization & MIS Analyst | Tableau, SQL, Python & Operations BI. Portfolio hub featuring free analyst calculators, synthetic datasets, automated BI quality gates, and Tableau Public dashboards.
+
+## Primary Entity Links
+- LinkedIn: https://www.linkedin.com/in/prafull-saxena/
+- Portfolio Website: https://prafullsaxena1.github.io/
+- GitHub: https://github.com/prafullsaxena1
+- Kaggle: https://www.kaggle.com/prafullsdata
+- Tableau Public: https://public.tableau.com/app/profile/prafullsaxena
+- Contact: prafullsaxena1@gmail.com
+
+## Core Expertise
+- Executive Tableau, Power BI, and Looker Studio dashboards (-40% management review time)
+- Automated Python & SQL data quality gates and reconciliation scripts
+- Operational shrinkage, capacity planning, and manday deficit modeling
+- Geospatial mapping, trust & safety ops, and AI-enabled MIS workflows
+
+## Featured Open Projects
+- [Streaming Content Ops: QA & Portfolio Mix Tracker](https://github.com/prafullsaxena1/streaming-ops-qa-dashboard): Synthetic catalog cleaning, automated reconciliation QA gates, and Tableau Public executive dashboard blueprint benchmarking content mix and release readiness.
+- [BI Quality Gates](https://github.com/prafullsaxena1/bi-quality-gates): Dependency-free Python data quality gates that automatically decide whether a BI report is safe to publish using synthetic data and daily status checks.
+- [Operational Deficit & Manday Tracker](https://github.com/prafullsaxena1/operational-deficit-manday-tracker): Synthetic capacity-planning dataset and Python KPI scripts modeling manday deficit, shrinkage, throughput, and SLA compliance.
+- [Streaming Content Ops EDA Notebook](https://www.kaggle.com/code/prafullsdata/streaming-content-ops-qa-eda): Companion Python notebook performing schema integrity checks, missing-value remediation, and distribution analysis on synthetic streaming operations data.
+
+## Free Interactive Browser Tools
+- Operational Shrinkage & Manday Deficit Calculator: https://prafullsaxena1.github.io/#tools
+- BI Pre-Publish CSV Quality Gate Checker: https://prafullsaxena1.github.io/#tools
